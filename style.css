@@ -1,0 +1,121 @@
+/* Reset default margins and padding for a clean slate */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif; /* Best modern font */
+}
+
+/* Fullscreen black background */
+body {
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Container centered with padding and rounded edges */
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 1000px;
+  background: #111;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+  border: 1px solid #333;
+}
+
+/* Header (Bangladesh) with large font size */
+h1 {
+  font-size: 2.5rem;
+  color: #58a6ff; /* Soft blue for premium look */
+  margin-bottom: 40px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* Box styling for each section (time remaining today & this year) */
+.box {
+  background: #222;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+  border: 1px solid #444;
+}
+
+/* Title of each box */
+.box-title {
+  font-size: 1.6rem;
+  color: #58a6ff;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Box content with columns for each time unit */
+.box-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Each time column */
+.time-column {
+  background: #333;
+  padding: 20px;
+  border-radius: 10px;
+  width: 30%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  color: #fff;
+}
+
+/* Styling each time data */
+p {
+  font-size: 1.3rem;
+  margin: 10px 0;
+}
+
+/* Bold the important parts (hours, minutes, etc.) */
+strong {
+  color: #58a6ff;  /* Highlight text in blue for emphasis */
+}
+
+/* Horizontal line */
+hr {
+  border: 1px solid #444;
+  margin: 20px 0;
+}
+
+span {
+  font-weight: bold;
+  font-size: 1.8rem;
+  color: #58a6ff;  /* Soft blue for important data */
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+  /* Adjust layout for smaller screens */
+  .box-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .time-column {
+    width: 90%;
+    margin-bottom: 15px;
+  }
+
+  span {
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 1.1rem;
+  }
+}
